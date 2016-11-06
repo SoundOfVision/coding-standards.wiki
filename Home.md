@@ -6,12 +6,12 @@
 
 * All names must be long enough to fully describe usage, short enough to allow readability. 
 * One-letter or two letter variables are only permitted in very short scopes.
-```c 
+```cpp
 YES:	for(int someIndex = 0; someIndex < 10; someIndex++ )
 NO:		for(int i = 0; i < 10; i++ )
 ```
 * More examples:
-```c
+```cpp
 
 ```
 * However, clear single-letter use is permitted in shorter cases:
@@ -19,12 +19,12 @@ NO:		for(int i = 0; i < 10; i++ )
 YES:	foreach(char c in "STRING")
 ```
 * If a variable name is made out of two or more words, use the more specific one first.
-```c
+```cpp
 YES:	TeamIndex
 NO:		IndexTeam 
 ```
 * If a variable is a boolean, use the positive condition, to avoid double negation.
-```
+```cpp
 YES:	IsOpen
 NO:		IsClosed (this would lead to !IsClosed)
 ```
@@ -42,7 +42,7 @@ Local Variables|__localVariable__
 
 
 * If one of the words is an acronym, only the first letter should be capitalized, to avoid confusion.
-```c
+```cpp
 YES:	GuiLabel
 NO:		GUILabel
 ```
@@ -69,13 +69,13 @@ NO:		GUILabel
 
 		
 * Architecture specific types are highly discouraged (uint, int16, int64, etc.).
-```
+```cpp
 YES:	int x, char y;
 NO:		int32 x, uint8 y;
 ```
 		
 * Never ever use __var__, even if it's extremely clear what you're using it for.
-```
+```cpp
 YES:	int x = 16;
 NO:		var x = 16;
 ```
@@ -90,18 +90,18 @@ NO:		var x = 16;
 |decimal|__10.0m__|	
 	
 * Always use short-hand value types  (int, string, bool) instead of their long-form counterparts (Integer, String, Float, etc.) for simple declarations.
-```
+```cpp
 YES:	string a = "a";
 NO:		String a = "a";
 ```
 * If possible, Always use long-form  (Integer, String, Boolean, etc.) to call static memebers.
-```
+```cpp
 YES:	Float.MaxValue;
 NO:		float.MaxValue;
 ```
 
 * Always join type and pointer, reference, or array symbols. 
-```sh
+```cpp
 YES: 	int* x, int[] y, int[,] z, int& w;
 NO:		int *x, int []y;
 ```		
@@ -109,7 +109,7 @@ NO:		int *x, int []y;
 ###1.3 Brackets
 
 * Brackets go on the next line for all scope declarations, including namespaces, classes, functions, if-while-for blocks, etc.  [This is called the Allman style] 
-```
+```cpp
 YES:		class Class
 			{
 				public Function(bool var )
@@ -128,7 +128,7 @@ NOT:		class Class {
 ```
 	
 * Always use brackets, even for single-liners. For example, use 
-```
+```cpp
 YES:		if ( a == true )
 			{
 				doSomething();
@@ -154,7 +154,7 @@ NOT:		if ( a == true )
 	catch(Exception e) {};
 ```					
  +  inline object declarations - If it fits on the same line, you can have the brackets close. If not, use the Allman notation. 
-```
+```cpp
 YES:	Object obj = new Object() { SomeMember = "Value", SomeOther = "Value" };
 OR:		Object obj = new Object()
 		{
@@ -169,7 +169,7 @@ OR any other combination
 ###1.4 Whitespace
 
 * Always use empty white lines after class declarations, functions and group logical calls together. For example:
-```php
+```cpp
 class Class
 {
 	private int m_nNumber;
@@ -190,7 +190,7 @@ class Class
 * When in doubt, insert a whiteline. Better to have more than less.
 		
 * Use spaces between calls, operators, members and if-while-for calls. For example, use
-```
+```cpp
 YES:	int a = b;
 		if ( a == b )
 		{
@@ -199,7 +199,7 @@ NO:		if(a == b)
 ```
 	
 * Do not use spaces between method calls. For example, use 
-```
+```cpp
 YES:	DoSomething(a, b, c, d); 
 NO:		DoSomething ( a, b, c, d);
 ```		
@@ -210,7 +210,7 @@ NO:		DoSomething ( a, b, c, d);
 ###1.5 Misc
 
 * Extending and implementing classes/interfaces is written on the same line, with the base class ALWAYS THE FIRST. For example, use:
-```php
+```cpp
 class MyClass : ClassBase, ISomeInterface
 ```
 	
@@ -226,7 +226,7 @@ class MyClass : ClassBase, ISomeInterface
 * Avoid do-while if at all possible.
 	
 * Always use ternary ifs for assignment. For example, use:
-```c++
+```cpp
 YES:	string title = showTitle ? input.Title : input.Id;
 NO:		string title = input.Id;
 		if ( showTitle == true )
@@ -236,7 +236,7 @@ NO:		string title = input.Id;
 ```		
 	
 * Use chained ternary ifs, but make sure code can be read. For example, use:
-```
+```cpp
 YES:	string a = (b < 0) ? "WARNING" :
 				   (b > 0) ? "ERROR" :
 							 "SUCCESS";
@@ -249,7 +249,7 @@ YES:	string title = input.Title ?? input.Id;
 NO:		string title = (input.Title == null) ? input.Id : input.Title;
 ```
 * Always compare to true, even if you compare bools. For example, use:
-```coffee
+```cpp
 YES:	if ( a == true )
 NO:		if ( a );
 ```		
