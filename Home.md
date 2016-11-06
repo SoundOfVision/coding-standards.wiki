@@ -28,6 +28,7 @@ YES:	IsOpen
 NO:		IsClosed (this would lead to !IsClosed)
 ```
 * CamelCase, pascalCase and under_scores will be used only in the following cases:
+|a|a|
 |---|---|
 |Classes and Namespaces|__ClassName__|
 |Interfaces|__IInterfaceName__|
@@ -36,7 +37,6 @@ NO:		IsClosed (this would lead to !IsClosed)
 |Static Members|__s_typePrivateMember__|
 |Const Members|__STATIC_MEMBER__|
 |Local Variables|__localVariable__|
-|---|---|
 
 
 * If one of the words is an acronym, only the first letter should be capitalized, to avoid confusion.
