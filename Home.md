@@ -32,17 +32,13 @@ NO:		IsClosed (this would lead to !IsClosed)
 
 a|a
 ---|---
-b|b
-
-
-|---|---|
-|Classes and Namespaces|__ClassName__|
-|Interfaces|__IInterfaceName__|
-|Public Members and all Methods|__PublicMember__|
-|Private Members (not Methods)|__m_typePrivateMember__|
-|Static Members|__s_typePrivateMember__|
-|Const Members|__STATIC_MEMBER__|
-|Local Variables|__localVariable__|
+Classes and Namespaces|__ClassName__
+Interfaces|__IInterfaceName__
+Public Members and all Methods|__PublicMember__
+Private Members (not Methods)|__m_typePrivateMember__
+Static Members|__s_typePrivateMember__
+Const Members|__STATIC_MEMBER__
+Local Variables|__localVariable__
 
 
 * If one of the words is an acronym, only the first letter should be capitalized, to avoid confusion.
