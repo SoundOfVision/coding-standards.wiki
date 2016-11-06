@@ -30,7 +30,7 @@ NO:		IsClosed (this would lead to !IsClosed)
 ```
 * CamelCase, pascalCase and under_scores will be used only in the following cases:
 
- | 
+What | How
 ---|---
 Classes and Namespaces|__ClassName__
 Interfaces|__IInterfaceName__
@@ -56,7 +56,8 @@ NO:		GUILabel
 
 * If possible, declare ALL members at the top of the class or of the function.
 * Private members need to have the "m_type" prefix, as follows :
-|---|---|
+
+|What|How|
 |---|---|
 |int,float,double,long,etc|__m_nMember__|
 |string|__m_strMember__|
@@ -80,7 +81,7 @@ NO:		var x = 16;
 ```
 		
 * Numbers have specific sufixes. use them in all cases, and always use the number separator ('.') even if it's not required.
-|---|---|
+|What|How|
 |---|---|
 |int|__10__|
 |float|__10.0f__|
