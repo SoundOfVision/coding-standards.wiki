@@ -81,13 +81,13 @@ NO:		var x = 16;
 ```
 		
 * Numbers have specific sufixes. use them in all cases, and always use the number separator ('.') even if it's not required.
+
 |What|How|
 |---|---|
 |int|__10__|
 |float|__10.0f__|
 |double|__10.0d__ (never 10.0)|
-|decimal|__10.0m__|
-	
+|decimal|__10.0m__|	
 	
 * Always use short-hand value types  (int, string, bool) instead of their long-form counterparts (Integer, String, Float, etc.) for simple declarations.
 ```
