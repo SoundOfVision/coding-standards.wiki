@@ -6,7 +6,7 @@
 
 * All names must be long enough to fully describe usage, short enough to allow readability. 
 * One-letter or two letter variables are only permitted in very short scopes.
-```cpp
+```php
 YES:	for(int someIndex = 0; someIndex < 10; someIndex++ )
 NO:		for(int i = 0; i < 10; i++ )
 ```
