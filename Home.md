@@ -30,6 +30,11 @@ NO:		IsClosed (this would lead to !IsClosed)
 ```
 * CamelCase, pascalCase and under_scores will be used only in the following cases:
 
+a|a
+---|---
+b|b
+
+
 |---|---|
 |Classes and Namespaces|__ClassName__|
 |Interfaces|__IInterfaceName__|
