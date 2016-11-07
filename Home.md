@@ -56,7 +56,8 @@ NO:		GUILabel
 
 |What|How|
 |---|---|
-|int,float,double,long,etc|__m_nMember__|
+|int,long,etc|__m_nMember__|
+|float,double,etc|__m_fMember__|
 |string|__m_strMember__|
 |bool|__m_bMember__ or __m_isMember__|
 |vectors (2D/3D)|__m_vecMember__|
