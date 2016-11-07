@@ -66,7 +66,7 @@ NO:		GUILabel
 |Objects|__m_objMember__ or __m_member__|
 
 		
-* Architecture specific types are highly discouraged (uint, int16, int64, etc.).
+* Architecture specific types are highly discouraged (uint, int16, int64, etc.), unless dealing with bit-sensitive code.
 ```php
 YES:	int x, char y;
 NO:		int32 x, uint8 y;
