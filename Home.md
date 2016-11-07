@@ -171,7 +171,7 @@ OR any other combination
 class Class
 {
 	private int m_nNumber;
-	private float m_nFloat;
+	private float m_fFloat;
 	
 	public int Index;
 	
