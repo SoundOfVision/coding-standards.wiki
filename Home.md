@@ -29,13 +29,14 @@ NO:		IsClosed (this would lead to !IsClosed)
 
 What | How
 ---|---
-Classes and Namespaces|__ClassName__
-Interfaces|__IInterfaceName__
-Public Members and all Methods|__PublicMember__
-Private Members (not Methods)|__m_typePrivateMember__
-Static Members|__s_typePrivateMember__
-Const Members|__STATIC_MEMBER__
-Local Variables|__localVariable__
+Classes and Namespaces|__*ClassName*__
+Interfaces|__I*InterfaceName*__
+Public Members and all Methods|__*PublicMember*__
+Private Members (not Methods)|__m_type*PrivateMember*__
+Public Static Members|__*StaticMember*__
+PrivateStatic Members|__s_type*PrivateMember*__
+Public/Private Const Members|__*STATIC_MEMBER*__
+Local Variables|__*localVariable*__
 
 
 * If one of the words is an acronym, only the first letter should be capitalized, to avoid confusion.
