@@ -129,16 +129,16 @@ NOT:		class Class {
 ```php
 YES:		if ( a == true )
 			{
-				doSomething();
+				DoSomething();
 			}
 		
 NOT:		if ( a == true ) 
-				doSomething()
+				DoSomething()
 ```			
 * 		If the code looks clearer for it, you can use single-liners on the same line :
 ```php
-	if ( a == true ) doSomething();
-	if ( b == true ) doSomethingElse();
+	if ( a == true ) DoSomething();
+	if ( b == true ) DoSomethingElse();
 	// Use sparingly!			
 ```
 		
@@ -147,7 +147,7 @@ NOT:		if ( a == true )
 ```php
 	try 
 	{
-		Statement();
+		DoSomething();
 	} 
 	catch(Exception e) {};
 ```					
