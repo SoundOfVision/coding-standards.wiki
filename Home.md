@@ -174,14 +174,14 @@ class Class
 	public int Index;
 	
 	private int m_nNumber;
-	private float m_fFloat;
+	private float m_fValue;
 	
-	public Init(int _number, float _float);
+	public Init(int number, float value);
 	{
 		base.Init();
 
-        m_nNumber = _number;
-        m_fFloat = _float;
+        m_nNumber = number;
+        m_fValue = value;
 
 		InitSomething();
 		InitSomethingElse();
@@ -317,9 +317,9 @@ class MyClass
 	
 * Follow this structure unless there's a very good reason not to:
 ```php
-public MyClass(int _number, string _title) : base()
+public MyClass(int number, string title) : base()
 {
-	m_nNumber = _number;
-	m_strTitle = _title;
+	m_nNumber = number;
+	m_strTitle = title;
 }
 ```
