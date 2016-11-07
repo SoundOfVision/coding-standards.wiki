@@ -179,8 +179,8 @@ class Class
 	{
 		base.Init();
 
-m_nNumber = _number;
-m_fFloat = _float;
+                m_nNumber = _number;
+                m_fFloat = _float;
 
 		InitSomething();
 		InitSomethingElse();
