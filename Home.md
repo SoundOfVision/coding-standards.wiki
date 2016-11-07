@@ -170,18 +170,23 @@ OR any other combination
 ```php
 class Class
 {
+	public int Index;
+	
 	private int m_nNumber;
 	private float m_fFloat;
 	
-	public int Index;
-	
-	public Init();
+	public Init(int _number, float _float);
 	{
+		base.Init();
+
+m_nNumber = _number;
+m_fFloat = _float;
+
 		InitSomething();
 		InitSomethingElse();
 		AndSomeMoreInit();
 		
-		base.Init();
+
 	}
 }
 ```		
