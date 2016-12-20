@@ -107,7 +107,7 @@ NO:		int *x, int []y;
 	
 ###1.3 Brackets
 
-* Brackets go on the next line for all scope declarations, including namespaces, classes, functions, if-while-for blocks, etc.  [This is called the Allman style] 
+* Brackets go on the next line for all scope declarations, including namespaces, classes, functions, if-while-for blocks, etc.  [We are enforcing the Allman style] 
 ```php
 YES:		class Class
 			{
